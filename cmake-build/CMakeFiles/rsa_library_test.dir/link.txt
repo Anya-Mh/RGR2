@@ -1,0 +1,1 @@
+/usr/bin/c++ -Wl,--dependency-file=CMakeFiles/rsa_library_test.dir/link.d CMakeFiles/rsa_library_test.dir/src/tests/rsa_library_test.cpp.o -o rsa_library_test  -Wl,-rpath,"/mnt/c/Users/vil20/OneDrive/Рабочий стол/RGR/cmake-build" librsa.so

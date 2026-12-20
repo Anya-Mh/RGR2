@@ -1,0 +1,1 @@
+/usr/bin/c++ -fPIC -Wl,--dependency-file=CMakeFiles/chacha20.dir/link.d -shared -Wl,-soname,libchacha20.so -o libchacha20.so CMakeFiles/chacha20.dir/src/algos/chacha20/chacha20.cpp.o CMakeFiles/chacha20.dir/src/algos/chacha20/chacha20_core.cpp.o

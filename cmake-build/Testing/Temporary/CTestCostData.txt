@@ -1,0 +1,7 @@
+aes_core 5 0.00159754
+chacha20_core 5 0.00175682
+aes_library 5 0.00304072
+chacha20_library 5 0.00315714
+rsa_library 5 0.00327196
+all_algorithms 5 0.0165975
+---

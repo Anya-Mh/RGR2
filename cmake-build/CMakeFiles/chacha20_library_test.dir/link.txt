@@ -1,0 +1,1 @@
+/usr/bin/c++ -Wl,--dependency-file=CMakeFiles/chacha20_library_test.dir/link.d CMakeFiles/chacha20_library_test.dir/src/tests/chacha20_library_test.cpp.o -o chacha20_library_test  -Wl,-rpath,"/mnt/c/Users/vil20/OneDrive/Рабочий стол/RGR/cmake-build" libchacha20.so

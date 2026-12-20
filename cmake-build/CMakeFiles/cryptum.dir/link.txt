@@ -1,0 +1,1 @@
+/usr/bin/c++ -Wl,--dependency-file=CMakeFiles/cryptum.dir/link.d CMakeFiles/cryptum.dir/src/cryptum/main.cpp.o CMakeFiles/cryptum.dir/src/cryptum/loader.cpp.o -o cryptum  -ldl

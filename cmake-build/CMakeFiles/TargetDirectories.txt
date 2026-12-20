@@ -1,0 +1,17 @@
+/mnt/c/Users/vil20/OneDrive/Рабочий стол/RGR/cmake-build/CMakeFiles/aes.dir
+/mnt/c/Users/vil20/OneDrive/Рабочий стол/RGR/cmake-build/CMakeFiles/chacha20.dir
+/mnt/c/Users/vil20/OneDrive/Рабочий стол/RGR/cmake-build/CMakeFiles/rsa.dir
+/mnt/c/Users/vil20/OneDrive/Рабочий стол/RGR/cmake-build/CMakeFiles/cryptum.dir
+/mnt/c/Users/vil20/OneDrive/Рабочий стол/RGR/cmake-build/CMakeFiles/cryptum_tests.dir
+/mnt/c/Users/vil20/OneDrive/Рабочий стол/RGR/cmake-build/CMakeFiles/aes_core_test.dir
+/mnt/c/Users/vil20/OneDrive/Рабочий стол/RGR/cmake-build/CMakeFiles/chacha20_core_test.dir
+/mnt/c/Users/vil20/OneDrive/Рабочий стол/RGR/cmake-build/CMakeFiles/aes_library_test.dir
+/mnt/c/Users/vil20/OneDrive/Рабочий стол/RGR/cmake-build/CMakeFiles/chacha20_library_test.dir
+/mnt/c/Users/vil20/OneDrive/Рабочий стол/RGR/cmake-build/CMakeFiles/rsa_library_test.dir
+/mnt/c/Users/vil20/OneDrive/Рабочий стол/RGR/cmake-build/CMakeFiles/test.dir
+/mnt/c/Users/vil20/OneDrive/Рабочий стол/RGR/cmake-build/CMakeFiles/edit_cache.dir
+/mnt/c/Users/vil20/OneDrive/Рабочий стол/RGR/cmake-build/CMakeFiles/rebuild_cache.dir
+/mnt/c/Users/vil20/OneDrive/Рабочий стол/RGR/cmake-build/CMakeFiles/list_install_components.dir
+/mnt/c/Users/vil20/OneDrive/Рабочий стол/RGR/cmake-build/CMakeFiles/install.dir
+/mnt/c/Users/vil20/OneDrive/Рабочий стол/RGR/cmake-build/CMakeFiles/install/local.dir
+/mnt/c/Users/vil20/OneDrive/Рабочий стол/RGR/cmake-build/CMakeFiles/install/strip.dir

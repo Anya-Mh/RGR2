@@ -1,0 +1,94 @@
+Start testing: Dec 16 10:40 +07
+----------------------------------------------------------
+1/6 Testing: aes_core
+1/6 Test: aes_core
+Command: "/mnt/c/Users/vil20/OneDrive/Рабочий стол/RGR/cmake-build/aes_core_test"
+Directory: /mnt/c/Users/vil20/OneDrive/Рабочий стол/RGR/cmake-build
+"aes_core" start time: Dec 16 10:40 +07
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"aes_core" end time: Dec 16 10:40 +07
+"aes_core" time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/6 Testing: chacha20_core
+2/6 Test: chacha20_core
+Command: "/mnt/c/Users/vil20/OneDrive/Рабочий стол/RGR/cmake-build/chacha20_core_test"
+Directory: /mnt/c/Users/vil20/OneDrive/Рабочий стол/RGR/cmake-build
+"chacha20_core" start time: Dec 16 10:40 +07
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"chacha20_core" end time: Dec 16 10:40 +07
+"chacha20_core" time elapsed: 00:00:00
+----------------------------------------------------------
+
+3/6 Testing: aes_library
+3/6 Test: aes_library
+Command: "/mnt/c/Users/vil20/OneDrive/Рабочий стол/RGR/cmake-build/aes_library_test"
+Directory: /mnt/c/Users/vil20/OneDrive/Рабочий стол/RGR/cmake-build
+"aes_library" start time: Dec 16 10:40 +07
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"aes_library" end time: Dec 16 10:40 +07
+"aes_library" time elapsed: 00:00:00
+----------------------------------------------------------
+
+4/6 Testing: chacha20_library
+4/6 Test: chacha20_library
+Command: "/mnt/c/Users/vil20/OneDrive/Рабочий стол/RGR/cmake-build/chacha20_library_test"
+Directory: /mnt/c/Users/vil20/OneDrive/Рабочий стол/RGR/cmake-build
+"chacha20_library" start time: Dec 16 10:40 +07
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"chacha20_library" end time: Dec 16 10:40 +07
+"chacha20_library" time elapsed: 00:00:00
+----------------------------------------------------------
+
+5/6 Testing: rsa_library
+5/6 Test: rsa_library
+Command: "/mnt/c/Users/vil20/OneDrive/Рабочий стол/RGR/cmake-build/rsa_library_test"
+Directory: /mnt/c/Users/vil20/OneDrive/Рабочий стол/RGR/cmake-build
+"rsa_library" start time: Dec 16 10:40 +07
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"rsa_library" end time: Dec 16 10:40 +07
+"rsa_library" time elapsed: 00:00:00
+----------------------------------------------------------
+
+6/6 Testing: all_algorithms
+6/6 Test: all_algorithms
+Command: "/mnt/c/Users/vil20/OneDrive/Рабочий стол/RGR/cmake-build/cryptum_tests"
+Directory: /mnt/c/Users/vil20/OneDrive/Рабочий стол/RGR/cmake-build
+"all_algorithms" start time: Dec 16 10:40 +07
+Output:
+----------------------------------------------------------
+All crypto tests passed
+<end of output>
+Test time =   0.08 sec
+----------------------------------------------------------
+Test Passed.
+"all_algorithms" end time: Dec 16 10:40 +07
+"all_algorithms" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Dec 16 10:40 +07
